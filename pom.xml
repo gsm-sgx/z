@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 父工程：继承总项目的依赖管理（必须和父工程的 groupId/artifactId/version 一致） -->
+    <parent>
+        <groupId>com.hospital.catering</groupId>
+        <artifactId>hospital-smart-catering</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath> <!-- 指向父工程的 pom.xml -->
+    </parent>
+
+    <!-- 模块自身信息（catering-pojo 是依赖模块，不是可运行应用） -->
+    <artifactId>catering-pojo</artifactId>
+    <name>catering-pojo</name>
+    <description>公共实体数据模块：包含 Entity、DTO、VO 等数据结构</description>
+
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+    <dependencies>
+        <!-- 1. Lombok：简化实体类（getter/setter/构造方法） -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- 2. MyBatis-Plus 核心依赖：支持 @TableName、@TableId 等注解 -->
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-annotation</artifactId>
+            <version>3.5.5</version> <!-- 和父工程 MyBatis-Plus 版本一致 -->
+        </dependency>
+
+        <!-- 3. JDK 时间工具：支持 LocalDateTime 等 Java 8+ 时间类型 -->
+        <dependency>
+            <groupId>javax.annotation</groupId>
+            <artifactId>javax.annotation-api</artifactId>
+            <version>1.3.2</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- 4. JSON 工具：支持实体类中 JSON 格式字段（如 user_health_profile.diseases） -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson2</artifactId>
+            <version>2.0.41</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- 编译插件：指定 Java 版本，支持 Lombok 注解 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <source>${java.version}</source>
+                    <target>${java.version}</target>
+                    <encoding>UTF-8</encoding>
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                            <version>1.18.30</version> <!-- 和父工程 Lombok 版本一致 -->
+                        </path>
+                    </annotationProcessorPaths>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
