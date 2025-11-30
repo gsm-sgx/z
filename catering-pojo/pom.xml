@@ -17,26 +17,26 @@
     <packaging>jar</packaging>
 
     <dependencies>
-        <!-- Lombok：简化实体类（getter/setter/构造方法） -->
+        <!-- Lombok -->
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <optional>true</optional>
         </dependency>
 
-        <!-- MyBatis-Plus 注解：支持 @TableName、@TableId 等 -->
+        <!-- MyBatis-Plus 注解 -->
         <dependency>
             <groupId>com.baomidou</groupId>
             <artifactId>mybatis-plus-annotation</artifactId>
         </dependency>
 
-        <!-- JSON 工具：支持实体类中 JSON 字段（如 user_health_profile.diseases） -->
+        <!-- fastjson2（继承父工程版本和坐标） -->
         <dependency>
-            <groupId>com.alibaba</groupId>
+            <groupId>com.alibaba.fastjson2</groupId>
             <artifactId>fastjson2</artifactId>
         </dependency>
 
-        <!-- JDK 时间工具：支持 LocalDateTime 等 Java 8+ 时间类型 -->
+        <!-- JDK 时间工具（继承父工程版本，无重复） -->
         <dependency>
             <groupId>javax.annotation</groupId>
             <artifactId>javax.annotation-api</artifactId>

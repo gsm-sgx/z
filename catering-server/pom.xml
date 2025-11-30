@@ -16,56 +16,64 @@
     <description>核心业务模块：可运行 Spring Boot 应用，包含所有业务逻辑</description>
     <packaging>jar</packaging>
 
+    <properties>
+        <java.version>17</java.version> <!-- 仅保留 Java 版本，MyBatis-Plus 版本继承父工程 -->
+    </properties>
+
     <dependencies>
-        <!-- 依赖自己的子模块 -->
+        <!-- 依赖自定义子模块 -->
         <dependency>
             <groupId>com.hospital.catering</groupId>
-            <artifactId>catering-common</artifactId> <!-- 依赖公共工具模块 -->
+            <artifactId>catering-common</artifactId>
         </dependency>
         <dependency>
             <groupId>com.hospital.catering</groupId>
-            <artifactId>catering-pojo</artifactId> <!-- 依赖实体数据模块 -->
+            <artifactId>catering-pojo</artifactId>
         </dependency>
 
-        <!-- Spring Boot Web：支持 HTTP 接口、Controller 等 -->
+        <!-- Spring Boot Web -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
-        <!-- Spring Boot 数据访问：JDBC + MySQL 驱动 -->
+        <!-- Spring Boot JDBC -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-jdbc</artifactId>
+            <artifactId>spring-boot-starter-jdbc</artifactId>
         </dependency>
+
+        <!-- MySQL 驱动 -->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
             <scope>runtime</scope>
         </dependency>
 
-        <!-- MyBatis-Plus 核心：简化 Mapper 层开发、分页插件等 -->
+        <!-- MyBatis-Plus（继承父工程版本） -->
         <dependency>
             <groupId>com.baomidou</groupId>
             <artifactId>mybatis-plus-boot-starter</artifactId>
-            <version>${mybatis-plus.version}</version>
         </dependency>
 
-        <!-- Redis：缓存、分布式锁等 -->
+        <!-- Redis -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-redis</artifactId>
         </dependency>
 
-        <!-- Hive 驱动：操作 Hive 数据库 -->
+        <!-- Hive 驱动（继承父工程版本） -->
         <dependency>
             <groupId>org.apache.hive</groupId>
             <artifactId>hive-jdbc</artifactId>
-            <version>3.1.3</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.eclipse.jetty.aggregate</groupId>
                     <artifactId>*</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>org.slf4j</groupId>
+                    <artifactId>slf4j-log4j12</artifactId>
                 </exclusion>
             </exclusions>
         </dependency>
@@ -80,12 +88,11 @@
 
     <build>
         <plugins>
-            <!-- Spring Boot 打包插件：支持打包成可运行 jar -->
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
-                    <mainClass>com.hospital.catering.HospitalSmartCateringApplication</mainClass> <!-- 启动类全路径 -->
+                    <mainClass>com.hospital.catering.HospitalSmartCateringApplication</mainClass>
                     <excludes>
                         <exclude>
                             <groupId>org.projectlombok</groupId>
@@ -96,13 +103,12 @@
                 <executions>
                     <execution>
                         <goals>
-                            <goal>repackage</goal> <!-- 重打包成可运行 jar -->
+                            <goal>repackage</goal>
                         </goals>
                     </execution>
                 </executions>
             </plugin>
 
-            <!-- 编译插件 -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -114,10 +120,12 @@
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
+                            <version>${lombok.version}</version>
                         </path>
                         <path>
                             <groupId>com.baomidou</groupId>
                             <artifactId>mybatis-plus-annotation</artifactId>
+                            <version>${mybatis-plus.version}</version>
                         </path>
                     </annotationProcessorPaths>
                 </configuration>

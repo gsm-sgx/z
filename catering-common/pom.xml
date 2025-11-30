@@ -4,35 +4,33 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <!-- 继承父工程（必须和父工程的 groupId/artifactId/version 完全一致） -->
     <parent>
         <groupId>com.hospital.catering</groupId>
         <artifactId>hospital-smart-catering</artifactId>
         <version>0.0.1-SNAPSHOT</version>
-        <relativePath>../pom.xml</relativePath> <!-- 父工程 pom 在上级目录 -->
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <!-- 模块信息 -->
     <artifactId>catering-common</artifactId>
     <name>catering-common</name>
     <description>公共工具模块：统一响应、异常处理、工具类等</description>
-    <packaging>jar</packaging> <!-- 打包成 jar，供其他模块依赖 -->
+    <packaging>jar</packaging>
 
     <dependencies>
-        <!-- Lombok：简化工具类代码 -->
+        <!-- Lombok -->
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <optional>true</optional>
         </dependency>
 
-        <!-- JSON 工具：处理响应数据序列化 -->
+        <!-- fastjson2（继承父工程版本和坐标） -->
         <dependency>
-            <groupId>com.alibaba</groupId>
+            <groupId>com.alibaba.fastjson2</groupId>
             <artifactId>fastjson2</artifactId>
         </dependency>
 
-        <!-- Spring 核心依赖：支持 @RestControllerAdvice 等注解（异常处理器用） -->
+        <!-- Spring 核心 -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
@@ -41,7 +39,6 @@
 
     <build>
         <plugins>
-            <!-- 编译插件：指定 Java 版本 -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
