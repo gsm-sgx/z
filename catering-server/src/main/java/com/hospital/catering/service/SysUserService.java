@@ -1,9 +1,9 @@
 package com.hospital.catering.service;
 
-import com.hospital.catering.pojo.dto.UserAccountDTO;
-import com.hospital.catering.pojo.dto.UserStatusDTO;
-import com.hospital.catering.pojo.vo.PageVO;
-import com.hospital.catering.pojo.vo.UserAccountVO;
+import com.hospital.catering.pojo.dto.admin.UserAccountDTO;
+import com.hospital.catering.pojo.dto.admin.UserStatusDTO;
+import com.hospital.catering.pojo.vo.common.PageVO;
+import com.hospital.catering.pojo.vo.admin.UserAccountVO;
 
 /**
  * 系统用户服务接口（账号管理核心逻辑）

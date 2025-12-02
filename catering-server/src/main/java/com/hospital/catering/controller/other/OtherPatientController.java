@@ -1,8 +1,8 @@
 package com.hospital.catering.controller.other;
 
-import com.hospital.catering.pojo.dto.PatientQueryDTO;
-import com.hospital.catering.pojo.vo.PatientQueryVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.doctor.PatientQueryDTO;
+import com.hospital.catering.pojo.vo.doctor.PatientQueryVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

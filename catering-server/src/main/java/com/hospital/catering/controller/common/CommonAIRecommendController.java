@@ -1,8 +1,8 @@
 package com.hospital.catering.controller.common;
 
-import com.hospital.catering.pojo.dto.AIRecommendQueryDTO;
-import com.hospital.catering.pojo.vo.AIRecommendVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.common.AIRecommendQueryDTO;
+import com.hospital.catering.pojo.vo.common.AIRecommendVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

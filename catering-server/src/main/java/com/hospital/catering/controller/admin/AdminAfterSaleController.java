@@ -1,8 +1,8 @@
 package com.hospital.catering.controller.admin;
 
-import com.hospital.catering.pojo.dto.AfterSaleApprovalDTO;
-import com.hospital.catering.pojo.vo.AfterSaleApprovalVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.canteen.AfterSaleApprovalDTO;
+import com.hospital.catering.pojo.vo.admin.AfterSaleApprovalVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

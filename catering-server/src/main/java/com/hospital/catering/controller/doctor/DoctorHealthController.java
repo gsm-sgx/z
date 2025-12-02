@@ -1,9 +1,9 @@
 package com.hospital.catering.controller.doctor;
 
-import com.hospital.catering.pojo.dto.DietaryRestrictionDTO;
-import com.hospital.catering.pojo.dto.UserHealthRestrictionDTO;
-import com.hospital.catering.pojo.vo.DietaryRestrictionVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.admin.DietaryRestrictionDTO;
+import com.hospital.catering.pojo.dto.doctor.UserHealthRestrictionDTO;
+import com.hospital.catering.pojo.vo.common.DietaryRestrictionVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
 

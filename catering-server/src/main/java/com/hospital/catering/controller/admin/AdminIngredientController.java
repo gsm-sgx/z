@@ -1,9 +1,9 @@
 package com.hospital.catering.controller.admin;
 
-import com.hospital.catering.pojo.dto.IngredientDTO;
-import com.hospital.catering.pojo.vo.PageVO;
-import com.hospital.catering.pojo.vo.IngredientVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.admin.IngredientDTO;
+import com.hospital.catering.pojo.vo.common.PageVO;
+import com.hospital.catering.pojo.vo.common.IngredientVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
 

@@ -1,8 +1,8 @@
 package com.hospital.catering.controller.canteen;
 
-import com.hospital.catering.pojo.dto.MealSetDTO;
-import com.hospital.catering.pojo.dto.MealSetStatusDTO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.canteen.MealSetDTO;
+import com.hospital.catering.pojo.dto.canteen.MealSetStatusDTO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
 

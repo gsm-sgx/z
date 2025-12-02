@@ -1,11 +1,11 @@
 package com.hospital.catering.controller.admin.impl;
 
 import com.hospital.catering.controller.admin.AdminUserController;
-import com.hospital.catering.pojo.dto.UserAccountDTO;
-import com.hospital.catering.pojo.dto.UserStatusDTO;
-import com.hospital.catering.pojo.vo.PageVO;
-import com.hospital.catering.pojo.vo.UserAccountVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.admin.UserAccountDTO;
+import com.hospital.catering.pojo.dto.admin.UserStatusDTO;
+import com.hospital.catering.pojo.vo.common.PageVO;
+import com.hospital.catering.pojo.vo.admin.UserAccountVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import com.hospital.catering.service.SysUserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;

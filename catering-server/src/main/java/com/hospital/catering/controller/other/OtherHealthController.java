@@ -1,7 +1,7 @@
 package com.hospital.catering.controller.other;
 
-import com.hospital.catering.pojo.dto.UserHealthRestrictionDTO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.doctor.UserHealthRestrictionDTO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

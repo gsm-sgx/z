@@ -29,5 +29,11 @@
         FROM sys_user
         WHERE username = #{username}
     </select>
-
+    <!-- 根据用户名或手机号查询用户 -->
+    <select id="selectByUsernameOrPhone" resultType="com.hospital.catering.pojo.entity.SysUser">
+        SELECT id, username, password, real_name, phone, role, status
+        FROM sys_user
+        WHERE (username = #{account} OR phone = #{account})
+        AND status = 1 <!-- 只查询启用状态的账号 -->
+    </select>
 </mapper>

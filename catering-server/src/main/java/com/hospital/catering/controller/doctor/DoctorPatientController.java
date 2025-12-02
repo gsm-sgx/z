@@ -1,11 +1,11 @@
 package com.hospital.catering.controller.doctor;
 
-import com.hospital.catering.pojo.dto.PatientAccountDTO;
-import com.hospital.catering.pojo.dto.PatientAccountUpdateDTO;
-import com.hospital.catering.pojo.dto.PatientBedBindDTO;
-import com.hospital.catering.pojo.dto.PatientBedUnbindDTO;
-import com.hospital.catering.pojo.vo.PatientBedBindVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.doctor.PatientAccountDTO;
+import com.hospital.catering.pojo.dto.doctor.PatientAccountUpdateDTO;
+import com.hospital.catering.pojo.dto.doctor.PatientBedBindDTO;
+import com.hospital.catering.pojo.dto.doctor.PatientBedUnbindDTO;
+import com.hospital.catering.pojo.vo.doctor.PatientBedBindVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
 

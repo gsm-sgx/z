@@ -33,4 +33,12 @@ public interface SysUserMapper extends BaseMapper<SysUser> {
      * @return 用户实体（不存在则返回null）
      */
     SysUser selectByUsername(@Param("username") String username);
+
+
+    /**
+     * 根据用户名或手机号查询用户
+     * @param account 用户名/手机号
+     * @return 用户实体（无则返回null）
+     */
+    SysUser selectByUsernameOrPhone(@Param("account") String account);
 }

@@ -1,7 +1,7 @@
 package com.hospital.catering.controller.canteen;
 
-import com.hospital.catering.pojo.dto.OrderOperationDTO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.dto.common.OrderOperationDTO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

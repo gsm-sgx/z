@@ -1,8 +1,8 @@
 package com.hospital.catering.controller.admin;
 
-import com.hospital.catering.pojo.vo.FinanceReportVO;
-import com.hospital.catering.pojo.vo.OrderSummaryVO;
-import com.hospital.catering.pojo.vo.ResponseVO;
+import com.hospital.catering.pojo.vo.admin.FinanceReportVO;
+import com.hospital.catering.pojo.vo.admin.OrderSummaryVO;
+import com.hospital.catering.pojo.vo.common.ResponseVO;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
