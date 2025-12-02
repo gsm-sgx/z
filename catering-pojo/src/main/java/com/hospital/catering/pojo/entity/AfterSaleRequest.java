@@ -20,10 +20,10 @@ public class AfterSaleRequest {
     @TableField("type")
     private Integer type; // 售后类型：1-退款，2-退款+退货，3-换货，4-投诉建议
 
-    @TableField(value = "status", defaultValue = "0")
+    @TableField(value = "status")
     private Integer status; // 处理状态：0-待处理，1-已受理，2-处理中，3-已完成，4-已关闭，5-驳回
 
-    @TableField(value = "amount", defaultValue = "0.00")
+    @TableField(value = "amount")
     private BigDecimal amount; // 申请退款金额（仅退款/退货时有效）
 
     @TableField("reason")

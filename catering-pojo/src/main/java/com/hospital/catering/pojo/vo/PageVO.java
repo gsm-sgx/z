@@ -14,9 +14,9 @@ public class PageVO<T> {
     // 构造方法（接收MyBatis-Plus分页对象）
     public PageVO(com.baomidou.mybatisplus.extension.plugins.pagination.Page<T> page) {
         this.total = page.getTotal();
-        this.pages = (int) page.getPages();
         this.pageNum = (int) page.getCurrent();
         this.pageSize = (int) page.getSize();
         this.list = page.getRecords();
+        this.pages = (int) Math.ceil((double) total / pageSize);
     }
 }

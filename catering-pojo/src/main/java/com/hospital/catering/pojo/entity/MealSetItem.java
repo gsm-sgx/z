@@ -15,6 +15,6 @@ public class MealSetItem {
     @TableField("dish_id")
     private Long dishId; // 菜品ID（外键，关联dish.id，禁止删除）
 
-    @TableField(value = "quantity", defaultValue = "1")
+    @TableField(value = "quantity")
     private Integer quantity; // 份数（固定菜品数量，如1份例汤）
 }

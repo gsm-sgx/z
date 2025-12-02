@@ -5,16 +5,14 @@ import com.hospital.catering.pojo.dto.UserStatusDTO;
 import com.hospital.catering.pojo.vo.PageVO;
 import com.hospital.catering.pojo.vo.UserAccountVO;
 import com.hospital.catering.pojo.vo.ResponseVO;
-import org.springframework.web.bind.annotation.*;
 import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.*;
 
 /**
  * 管理员-账号管理接口
  * 负责医护人员、食堂、配送员账号的创建、状态管理及列表查询
  */
-@RestController
-@RequestMapping("/admin/user")
-public interface AdminUserController {
+public interface AdminUserController { // 移除 @RestController 和 @RequestMapping
 
     /**
      * 新建角色账号（管理员）
@@ -22,7 +20,7 @@ public interface AdminUserController {
      * @param dto 账号创建参数（含登录名、密码、真实姓名、手机号、角色）
      * @return 操作结果（成功/失败信息，含初始账号信息）
      */
-    @PostMapping("/account")
+    @PostMapping("/admin/user/account") // 接口方法上指定完整路径（或在实现类统一指定）
     ResponseVO<Void> createUserAccount(@Valid @RequestBody UserAccountDTO dto);
 
     /**
@@ -31,7 +29,7 @@ public interface AdminUserController {
      * @param dto 账号状态修改参数（含用户ID、目标状态）
      * @return 操作结果（成功/失败信息）
      */
-    @PutMapping("/status")
+    @PutMapping("/admin/user/status")
     ResponseVO<Void> updateUserStatus(@Valid @RequestBody UserStatusDTO dto);
 
     /**
@@ -44,7 +42,7 @@ public interface AdminUserController {
      * @param pageSize 每页条数（必填，默认10）
      * @return 分页账号列表VO（含总条数、总页数、当前页数据）
      */
-    @GetMapping("/list")
+    @GetMapping("/admin/user/list")
     ResponseVO<PageVO<UserAccountVO>> getUserAccountPage(
             @RequestParam(required = false) String phone,
             @RequestParam(required = false) String realName,

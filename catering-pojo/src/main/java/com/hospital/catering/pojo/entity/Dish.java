@@ -32,10 +32,10 @@ public class Dish {
     @TableField("tags")
     private String tags; // 辅助标签
 
-    @TableField(value = "is_available", defaultValue = "1")
+    @TableField(value = "is_available")
     private Integer isAvailable; // 是否上架：1-是，0-否
 
-    @TableField(value = "approval_status", defaultValue = "0")
+    @TableField(value = "approval_status")
     private Integer approvalStatus; // 审批状态：0-待审，1-通过，2-驳回
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)
@@ -53,6 +53,6 @@ public class Dish {
     @TableField("avg_rating")
     private BigDecimal avgRating; // 平均评分（1~5，默认NULL，定时更新）
 
-    @TableField(value = "rating_count", defaultValue = "0")
+    @TableField(value = "rating_count")
     private Integer ratingCount; // 评分次数（默认0）
 }

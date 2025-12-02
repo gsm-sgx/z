@@ -1,33 +1,22 @@
 package com.hospital.catering.pojo.entity;
 
-import com.baomidou.mybatisplus.annotation.*;
+import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.IdType;
+import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
-import java.time.LocalDateTime;
+import java.math.BigDecimal;
+import java.time.LocalDate;
 
 @Data
-@TableName("review")
-public class Review {
-    @TableId(type = IdType.AUTO)
-    private Long id; // 评价ID
-
-    @TableField("order_no")
-    private String orderNo; // 订单号（外键，关联food_order.order_no）
-
-    @TableField("user_id")
-    private Long userId; // 评价用户ID（外键，关联sys_user.id）
-
-    @TableField("dish_id")
-    private Long dishId; // 菜品ID（与setmeal_id互斥）
-
-    @TableField("setmeal_id")
-    private Long setmealId; // 套餐ID（与dish_id互斥）
-
-    @TableField("rating")
-    private Integer rating; // 评分（1~5）
-
-    @TableField("comment")
-    private String comment; // 评论内容
-
-    @TableField(value = "create_time", fill = FieldFill.INSERT)
-    private LocalDateTime createTime; // 评价时间
+@TableName("report_daily_summary")
+public class ReportDailySummary {
+    @TableId(type = IdType.INPUT)
+    private LocalDate statDate; // 统计日期（主键）
+    private Integer totalOrders; // 总订单数（默认0）
+    private Integer totalUsers; // 下单用户数（默认0）
+    private BigDecimal totalRevenue; // 总收入（默认0.00）
+    private BigDecimal avgRating; // 平均评分
+    private Long topDishId; // 热销菜品ID（快照）
+    private String topDishName; // 热销菜品名
+    private Integer diabeticOrderCnt; // 糖尿病相关订单数（默认0）
 }

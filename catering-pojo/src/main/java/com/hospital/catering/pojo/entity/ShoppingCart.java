@@ -29,7 +29,7 @@ public class ShoppingCart {
     @TableField("price")
     private BigDecimal price; // 单价快照
 
-    @TableField(value = "quantity", defaultValue = "1")
+    @TableField(value = "quantity")
     private Integer quantity; // 数量
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)

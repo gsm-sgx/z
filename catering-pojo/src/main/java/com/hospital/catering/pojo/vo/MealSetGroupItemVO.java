@@ -2,6 +2,8 @@ package com.hospital.catering.pojo.vo;
 
 import lombok.Data;
 
+import java.math.BigDecimal;
+
 @Data
 public class MealSetGroupItemVO {
     private Long id; // 组明细ID

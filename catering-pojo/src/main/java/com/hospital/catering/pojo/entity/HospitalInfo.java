@@ -22,6 +22,6 @@ public class HospitalInfo {
     @TableField("address_text")
     private String addressText; // 医院文字地址（如北京市东城区XX路1号）
 
-    @TableField(value = "delivery_radius_meters", defaultValue = "2000")
+    @TableField(value = "delivery_radius_meters")
     private Integer deliveryRadiusMeters; // 配送服务半径（米），默认2000=2km
 }

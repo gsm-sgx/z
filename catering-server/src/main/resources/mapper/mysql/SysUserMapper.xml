@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.hospital.catering.mapper.SysUserMapper">
+
+    <!-- 分页查询账号列表 -->
+    <select id="selectUserPage" resultType="com.hospital.catering.pojo.entity.SysUser">
+        SELECT id, username, real_name, phone, role, status, create_time
+        FROM sys_user
+        <where>
+            <!-- 模糊查询：手机号 -->
+            <if test="phone != null and phone != ''">
+                AND phone LIKE CONCAT('%', #{phone}, '%')
+            </if>
+            <!-- 模糊查询：真实姓名 -->
+            <if test="realName != null and realName != ''">
+                AND real_name LIKE CONCAT('%', #{realName}, '%')
+            </if>
+            <!-- 精确查询：角色 -->
+            <if test="role != null">
+                AND role = #{role}
+            </if>
+        </where>
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 根据用户名查询用户 -->
+    <select id="selectByUsername" resultType="com.hospital.catering.pojo.entity.SysUser">
+        SELECT id, username, password, status
+        FROM sys_user
+        WHERE username = #{username}
+    </select>
+
+</mapper>

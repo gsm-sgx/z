@@ -28,7 +28,7 @@ public class UserAddress {
     @TableField("room_no")
     private String roomNo; // 房间号/病房号（如"403"）
 
-    @TableField(value = "is_default", defaultValue = "0")
+    @TableField(value = "is_default")
     private Integer isDefault; // 是否默认地址：1-是，0-否
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)
@@ -37,6 +37,6 @@ public class UserAddress {
     @TableField(value = "update_time", fill = FieldFill.INSERT_UPDATE)
     private LocalDateTime updateTime; // 更新时间
 
-    @TableField(value = "is_hospital_valid", defaultValue = "0")
+    @TableField(value = "is_hospital_valid")
     private Integer isHospitalValid; // 是否为医院审核通过的有效配送地址：0-否，1-是
 }

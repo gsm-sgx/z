@@ -15,7 +15,7 @@ public class MealSetGroupItem {
     @TableField("dish_id")
     private Long dishId; // 菜品ID（外键，关联dish.id，禁止删除）
 
-    @TableField(value = "sort_order", defaultValue = "0")
+    @TableField(value = "sort_order")
     private Integer sortOrder; // 菜品在组内展示顺序（数字越小越靠前）
 
     @TableField("remark")

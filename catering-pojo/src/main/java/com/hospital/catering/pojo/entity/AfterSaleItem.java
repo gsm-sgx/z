@@ -25,7 +25,7 @@ public class AfterSaleItem {
     @TableField("name")
     private String name; // 商品名称快照
 
-    @TableField(value = "quantity", defaultValue = "1")
+    @TableField(value = "quantity")
     private Integer quantity; // 申请售后数量
 
     @TableField("unit_price")

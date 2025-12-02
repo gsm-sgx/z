@@ -25,7 +25,7 @@ public class InpatientBedAssignment {
     @TableField("discharge_time")
     private LocalDateTime dischargeTime; // 出院时间（NULL=未出院）
 
-    @TableField(value = "status", defaultValue = "1")
+    @TableField(value = "status")
     private Integer status; // 1-住院中，2-已出院
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)

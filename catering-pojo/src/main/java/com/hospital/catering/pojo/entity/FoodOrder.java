@@ -20,7 +20,7 @@ public class FoodOrder {
     @TableField("order_type")
     private Integer orderType; // 0-堂食，1-病房配送，2-到店取餐
 
-    @TableField(value = "take_meal_no", unique = true)
+    @TableField(value = "take_meal_no")
     private String takeMealNo; // 取餐编号（堂食/取餐专用，唯一索引）
 
     @TableField("total_amount")
@@ -32,7 +32,7 @@ public class FoodOrder {
     @TableField("payment_method")
     private Integer paymentMethod; // 支付方式：0-微信支付，1-支付宝支付，2-现金支付，3-记账支付，4-医保支付
 
-    @TableField(value = "payment_status", defaultValue = "0")
+    @TableField(value = "payment_status" )
     private Integer paymentStatus; // 支付状态：0-未付，1-已付，2-部分退款，3-全额退款
 
     @TableField("transaction_no")
@@ -44,7 +44,7 @@ public class FoodOrder {
     @TableField("user_remark")
     private String userRemark; // 用户临时备注（如"放护士站"）
 
-    @TableField(value = "status", defaultValue = "0")
+    @TableField(value = "status")
     private Integer status; // 订单状态：0-待支付，1-已支付，2-制作中，3-待取餐/配送中，4-已完成，5-已取消，6-退款中，7-已退款
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)
@@ -56,6 +56,6 @@ public class FoodOrder {
     @TableField("cancel_time")
     private LocalDateTime cancelTime; // 取消时间
 
-    @TableField(value = "user_location_type", defaultValue = "2")
+    @TableField(value = "user_location_type")
     private Integer userLocationType; // 用户下单位置类型：1-院内（≤2km），2-远程（>2km）
 }

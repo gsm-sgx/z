@@ -16,10 +16,10 @@ public class PatientGuardian {
     @TableField("guardian_user_id")
     private Long guardianUserId; // 监护人/家属ID (role=5)
 
-    @TableField(value = "relation_type", defaultValue = "0")
+    @TableField(value = "relation_type")
     private Integer relationType; // 关系类型: 1-配偶, 2-子女, 3-父母, 4-兄弟姐妹, 5-其他
 
-    @TableField(value = "verified", defaultValue = "0")
+    @TableField(value = "verified")
     private Integer verified; // 是否已验证: 0-未验证, 1-已验证（如短信确认）
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)

@@ -19,10 +19,10 @@ public class HospitalBed {
     @TableField("bed_no")
     private String bedNo; // 床位号
 
-    @TableField(value = "full_code", unique = true)
+    @TableField(value = "full_code")
     private String fullCode; // 唯一编码，如"A栋-301-02"
 
-    @TableField(value = "status", defaultValue = "0")
+    @TableField(value = "status")
     private Integer status; // 0-空闲，1-占用，2-维修
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)

@@ -9,7 +9,7 @@ public class DietaryRestrictionDict {
     @TableId(type = IdType.AUTO)
     private Long id; // 限制ID
 
-    @TableField(value = "name", unique = true)
+    @TableField(value = "name")
     private String name; // 限制名称（如"低糖""低盐""低脂""无麸质"，唯一）
 
     @TableField("description")

@@ -15,13 +15,13 @@ public class MealSetGroup {
     @TableField("group_name")
     private String groupName; // 组名称（如"主食""配菜""饮品"）
 
-    @TableField(value = "min_choose", defaultValue = "1")
+    @TableField(value = "min_choose")
     private Integer minChoose; // 最少选择数量（如1=至少选1个）
 
-    @TableField(value = "max_choose", defaultValue = "1")
+    @TableField(value = "max_choose")
     private Integer maxChoose; // 最多选择数量（如1=最多选1个）
 
-    @TableField(value = "sort_order", defaultValue = "0")
+    @TableField(value = "sort_order")
     private Integer sortOrder; // 组展示顺序（数字越小越靠前）
 
     @TableField("description")

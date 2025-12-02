@@ -19,7 +19,7 @@ public class DishApproval {
     @TableField("action_type")
     private Integer actionType; // 操作类型：1-新增，2-修改，3-删除
 
-    @TableField(value = "status", defaultValue = "0")
+    @TableField(value = "status")
     private Integer status; // 审批状态：0-待审，1-通过，2-驳回
 
     @TableField("submitter_id")

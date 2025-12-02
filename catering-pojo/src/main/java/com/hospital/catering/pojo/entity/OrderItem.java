@@ -29,7 +29,7 @@ public class OrderItem {
     @TableField("price_at_order")
     private BigDecimal priceAtOrder; // 下单时单价
 
-    @TableField(value = "quantity", defaultValue = "1")
+    @TableField(value = "quantity")
     private Integer quantity; // 数量
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)
